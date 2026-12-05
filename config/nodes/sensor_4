@@ -1,0 +1,13 @@
+List of parameters
+------------------------------------------
+device_type:1
+device_id:4
+device_longitude:9.887126684188843
+device_latitude:37.231495123049505
+device_elevation:0.0
+device_radius:0.0
+device_hide:0
+device_pic:0
+device_draw_battery:false
+device_sensor_unit_radius:500.0
+device_script_file_name:capteur_gas.csc
